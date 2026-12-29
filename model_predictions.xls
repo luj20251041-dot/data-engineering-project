@@ -1,0 +1,52 @@
+Country,Actual,Predicted
+Brazil,False,False
+Paraguay,True,False
+Madagascar,False,False
+Vatican City,True,False
+Eritrea,False,True
+Mali,True,True
+Bouvet Island,False,False
+Spain,False,False
+Qatar,False,True
+South Korea,False,False
+Uruguay,False,False
+Russia,False,False
+Ecuador,False,False
+Italy,False,False
+Somalia,False,True
+Hungary,True,True
+Samoa,False,False
+Iran,False,False
+Macau,False,False
+South Sudan,True,True
+Guam,False,False
+Dominica,False,False
+Greenland,False,False
+El Salvador,False,False
+Tanzania,False,False
+Belarus,True,True
+Nicaragua,False,False
+Sweden,False,True
+Åland Islands,False,False
+Comoros,False,False
+Northern Cyprus,False,True
+Turkey,False,False
+Burundi,True,True
+Wallis and Futuna,False,False
+Albania,False,True
+Austria,True,True
+Morocco,False,True
+Tonga,False,False
+Barbados,False,False
+Saint Martin,False,False
+Lebanon,False,True
+Nigeria,False,False
+Faroe Islands,False,False
+Fiji,False,False
+Zimbabwe,True,True
+Mexico,False,False
+French Southern and Antarctic Lands,False,False
+Liberia,False,True
+Iraq,False,True
+Kiribati,False,False
+United Kingdom,False,False
